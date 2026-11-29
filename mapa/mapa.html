@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Consulta el mapa de accesibilidad e infraestructura inclusiva de la Universidad Politécnica de Chiapas.">
+
+    <title>Mapa y simbología | UP Chiapas</title>
+
+    <!-- Tipografía -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+
+        <div class="brand">
+            <div class="brand-icon">UP</div>
+
+            <div>
+                <h2>UP Chiapas</h2>
+                <span>Infraestructura inclusiva</span>
+            </div>
+        </div>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav class="navigation">
+            <a href="index.html">Inicio</a>
+            <a href="mapa.html" aria-current="page">Mapa y simbología</a>
+            <a href="diagnostico.html">Diagnóstico y referencias</a>
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container">
+
+        <!-- ENCABEZADO DEL MAPA -->
+        <section class="map-section" id="mapa">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    EXPLORACIÓN DEL CAMPUS
+                </span>
+
+                <h1>Mapa de accesibilidad</h1>
+
+                <p class="section-description">
+                    Consulta la distribución de las instalaciones
+                    universitarias e identifica los elementos
+                    relacionados con la accesibilidad, circulación
+                    y posibles barreras físicas.
+                </p>
+
+                <span class="map-status" id="mapStatus">
+                    Vista general · 100%
+                </span>
+
+            </div>
+
+
+            <!-- VISOR INTERACTIVO -->
+            <div class="viewer" id="viewer">
+
+                <!-- ÁREA DEL MAPA -->
+                <div class="map-area" id="mapArea">
+
+                    <div class="map-content" id="mapContent">
+
+                        <img
+                            src="assets/mapa.svg"
+                            alt="Croquis de las instalaciones de la Universidad Politécnica de Chiapas"
+                            class="campus-map"
+                            draggable="false"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTROLES -->
+                <div class="toolbar">
+
+                    <button
+                        type="button"
+                        id="zoomIn"
+                        aria-label="Acercar mapa"
+                        title="Acercar"
+                    >
+                        +
+                    </button>
+
+                    <button
+                        type="button"
+                        id="zoomOut"
+                        aria-label="Alejar mapa"
+                        title="Alejar"
+                    >
+                        −
+                    </button>
+
+                    <button
+                        type="button"
+                        id="reset"
+                        aria-label="Restablecer vista del mapa"
+                        title="Restablecer"
+                    >
+                        ↺
+                    </button>
+
+                    <button
+                        type="button"
+                        id="fullscreen"
+                        aria-label="Ver mapa en pantalla completa"
+                        title="Pantalla completa"
+                    >
+                        ⛶
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <p class="map-help">
+                Utiliza los controles para acercar o alejar el mapa.
+                También puedes desplazarte arrastrando el croquis
+                con el cursor o utilizando la rueda del ratón.
+            </p>
+
+        </section>
+
+
+       <!-- SIMBOLOGÍA -->
+<section class="legend-section" id="leyenda">
+
+    <div class="section-heading">
+        <span class="eyebrow">REFERENCIA DEL MAPA</span>
+        <h2>Simbología</h2>
+        <p class="section-description">
+            Identificación de los elementos representados en el mapa del campus.
+        </p>
+    </div>
+
+    <div class="legend-grid">
+
+        <div class="legend-item">
+            <span class="legend-color building"></span>
+            <div>
+                <strong>Edificios</strong>
+                <p>Infraestructura y espacios físicos de la universidad.</p>
+            </div>
+        </div>
+
+        <div class="legend-item">
+            <span class="legend-color pathway"></span>
+            <div>
+                <strong>Pasillos</strong>
+                <p>Red de circulación peatonal del campus.</p>
+            </div>
+        </div>
+
+        <div class="legend-item">
+            <span class="legend-color meeting-point"></span>
+            <div>
+                <strong>Puntos de reunión</strong>
+                <p>Ubicaciones destinadas como puntos de reunión.</p>
+            </div>
+        </div>
+
+        <div class="legend-item">
+            <span class="legend-color stairs"></span>
+            <div>
+                <strong>Escaleras</strong>
+                <p>Ubicación de escaleras y accesos con desnivel.</p>
+            </div>
+        </div>
+
+        <div class="legend-item">
+            <span class="legend-color ramp"></span>
+            <div>
+                <strong>Rampas</strong>
+                <p>Ubicación de rampas de circulación.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <p>Universidad Politécnica de Chiapas</p>
+
+        <span>
+            Bioseguridad e Infraestructura Inclusiva · 2026
+        </span>
+
+    </footer>
+
+
+    <!-- FUNCIONALIDAD DEL MAPA -->
+    <script src="js/app.js"></script>
+
+</body>
+</html>
